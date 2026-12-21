@@ -44,3 +44,8 @@ next-env.d.ts
 
 # supabase
 supabase/.temp/
+
+# cPanel deploy bundle
+/.bundle/
+/.bundle-tmp/
+/bundle.tar.gz

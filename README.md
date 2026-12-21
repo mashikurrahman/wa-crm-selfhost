@@ -1,3 +1,6 @@
+> **This copy adds a step-by-step guide for cPanel shared hosting: see [cpanel/README.md](cpanel/README.md).**
+> The app itself is the upstream open-source wacrm by ArnasDon, MIT licensed.
+
 # wacrm — open-source WhatsApp CRM
 
 > Free, MIT-licensed, self-hosted CRM for WhatsApp® — shared inbox,
